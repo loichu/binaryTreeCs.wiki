@@ -1,4 +1,4 @@
-```c#
+```cs
 while (binaryTree.Nodes.Count > 1)
            {
                var weight = binaryTree.Nodes[0].Weight + binaryTree.Nodes[1].Weight;
