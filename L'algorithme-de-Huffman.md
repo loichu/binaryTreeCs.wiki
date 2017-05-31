@@ -22,3 +22,4 @@ Maintenant que ces deux lettres sont "rangées", nous ne prendront en compte plu
 En réalité, dans le code, nous feront l'inverse: nous utiliserons les lettres comme si c'était des nœuds sans branche car nous aurons bien plus de nœuds que de lettres.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/HuffmanCodeAlg.png)
+\ 
