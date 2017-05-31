@@ -5,7 +5,7 @@ Cette configuration nous arrange bien car elle nous permet de nous servir de nos
 
 L'arbre utilisé pour le langage morse utilise le même système. Au lieu d'utiliser des 1 et des 0 on utilise des traits et des points ou des longs et des courts.
 
-![](rsc/Huffman_tree_2)
+![](rsc/Huffman_tree_2.png)
 
 # Où est-il utilisé ?
 Cet algorithme est utilisé quasiment partout où l'on trouve de la compression. D'autres algorithmes de compression existent mais celui de Huffman garde le meilleur rapport facilité d'implémentation / efficacité. 
@@ -21,4 +21,4 @@ Maintenant que ces deux lettres sont "rangées", nous ne prendront en compte plu
 
 En réalité, dans le code, nous feront l'inverse: nous utiliserons les lettres comme si c'était des nœuds sans branche car nous aurons bien plus de nœuds que de lettres.
 
-![](rsc/HuffmanCodeAlg)
+![](rsc/HuffmanCodeAlg.png)
