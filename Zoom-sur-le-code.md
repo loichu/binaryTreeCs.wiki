@@ -21,7 +21,7 @@ Nous allons donc utiliser 2 constructeurs (qui permettent d'instancier, de donne
 
 * Les feuilles possèdent une lettre et un poids.
 
-* La signature sera utile plus tard, pour retrouver le code binaire de chaque lettre.
+* La signature sera utile plus tard, nous y stockeront le code binaire de chaque lettre.
 ```cs
 internal class Node
 {
