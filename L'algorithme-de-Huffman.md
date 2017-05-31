@@ -5,7 +5,7 @@ Cette configuration nous arrange bien car elle nous permet de nous servir de nos
 
 L'arbre utilisé pour le langage morse utilise le même système. Au lieu d'utiliser des 1 et des 0 on utilise des traits et des points ou des longs et des courts.
 
-![](https://github.com/loichu/binaryTreeCs/wiki/rsc/Huffman_tree_2.png)
+![](https://github.com/loichu/binaryTreeCs/wiki/rsc/Huffman_tree.png)
 
 # Où est-il utilisé ?
 Cet algorithme est utilisé quasiment partout où l'on trouve de la compression. D'autres algorithmes de compression existent mais celui de Huffman garde le meilleur rapport facilité d'implémentation / efficacité. 
