@@ -1,4 +1,4 @@
-# Qu'est ce que c'est TEST?
+# Qu'est ce que c'est ?
 Il s'agit de l'algorithme le plus optimisé pour compresser des données. Il est souvent représenté sous forme d'arbre. On appelle cet arbre "arbre binaire" car il est composé de nœuds ayant chacun 2 embranchements. 
 
 Cette configuration nous arrange bien car elle nous permet de nous servir de nos chiffres préférés 1 et 0 pour donner le chemin de chaque lettre. 
@@ -22,4 +22,3 @@ Maintenant que ces deux lettres sont "rangées", nous ne prendront en compte plu
 En réalité, dans le code, nous feront l'inverse: nous utiliserons les lettres comme si c'était des nœuds sans branche car nous aurons bien plus de nœuds que de lettres.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/d/d8/HuffmanCodeAlg.png)
-\ 
