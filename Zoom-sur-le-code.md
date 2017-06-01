@@ -7,13 +7,13 @@ Pour illustrer ça la table dans le catalogue ikea serait une class mais une foi
 
 ### Résumons
 * La table dans le catalogue est une class
-* La (Les) table(s) qu'on achète sont des objets *instanciés*
+* La (Les) table(s) qu'on achète sont des objets **instanciés**
 
 # Les classes que nous allons utiliser
 ## Class Node
-Rappelles-toi des nœuds et des lettres dans l'arbre ! Je t'avais dit que les lettres (qu'on peut appeler feuilles pour être plus générique) seraient considérées comme des nœuds. 
+Rappelles-toi des nœuds et des lettres dans l'arbre ! Je t'avais dit que les lettres (qu'on peut appeler feuilles pour être plus générique) seraient considérées comme des nœuds.
 
-C'est ici que nous allons décrire l'objet nœud qui peut être en réalité un nœud ou une feuille. 
+C'est ici que nous allons décrire l'objet nœud qui peut être en réalité un nœud ou une feuille.
 
 Nous allons donc utiliser 2 constructeurs (qui permettent d'instancier, de donner vie à l'objet). Le premier pour créer un véritable nœud et le second pour créer un nœud sans branche, donc une feuille.
 

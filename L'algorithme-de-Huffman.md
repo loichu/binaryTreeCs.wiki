@@ -23,6 +23,6 @@ Maintenant que ces deux feuilles sont "rangées", nous ne prendront en compte pl
 
 En réalité, dans le code, nous feront l'inverse: nous utiliserons les feuilles comme si c'était des nœuds sans branche car nous aurons bien plus de nœuds que de feuilles.
 
-Nous recommençons cette opération jusqu'à n'avoir plus qu'un seul nœud qui contient tous les autres nœuds. Au bout de l'arbre se trouveront les feuilles qui auront chacune une "adresse" ou "*signature*" unique.
+Nous recommençons cette opération jusqu'à n'avoir plus qu'un seul nœud qui contient tous les autres nœuds. Au bout de l'arbre se trouveront les feuilles qui auront chacune une "adresse" ou "**signature**" unique.
 
 ![](https://github.com/loichu/binaryTreeCs/wiki/rsc/HuffmanCodeAlg.png)
