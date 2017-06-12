@@ -49,3 +49,53 @@ internal class Node
     }
 }
 ```
+## Class BinaryTree
+
+Cette classe sert à contenir l'arbre binaire. Ses propriétés sont:
+
+* AddressMappingTable - Contient la table de correspondance entre les lettres et le code binaire.
+* Nodes - Liste contenant tous les nœuds, n'en contiendra plus qu'un au final (celui d'en haut).
+
+Dans cette classe il y a aussi une méthode qui permet de trouver les 2 minimums de la liste. Mais nous n'en parleront pas.
+
+En revanche, il y une méthode très importante qui permet de parcourir l'arbre de manière itérative. Je vous invite à consulter sa documentation dans la rubrique Itératif / Récursif.
+
+```cs
+internal class BinaryTree
+    {
+        public static Dictionary<string, char> AddressMappingTable = new Dictionary<string, char>(); // Tableau de correspondance
+
+        public List<Node> Nodes; // Liste de noeuds
+        
+        // Trouve les deux minimums
+        public void FindTwoMinimums()
+        {
+            var min1 = Nodes[0];
+            var min2 = Nodes[1];
+            
+            foreach (var node in Nodes)
+            {
+                if (node.Weight < Nodes[0].Weight)
+                {
+                    min1 = node;
+                } 
+                else if (node.Weight < Nodes[1].Weight)
+                {
+                    min2 = node;
+                }
+            }
+            
+            Nodes.Insert(0, min1);
+            Nodes.Remove(min1);
+            
+            Nodes.Insert(1, min2);
+            Nodes.Remove(min2);
+        }
+
+        // Parcourt l'arbre de manière itérative
+        public void IterativeReading()
+        {
+            // Voir dans la rubrique appropriée...
+        }
+    }
+```
