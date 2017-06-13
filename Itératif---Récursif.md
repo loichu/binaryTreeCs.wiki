@@ -74,3 +74,4 @@ public void IterativeReading()
     }
 }
 ```
+Cette manière de faire est plus efficace car elle ne stock jamais tout l'arbre en mémoire. Uniquement des petits bouts d'arbre sont traité à chaque itération. Une fois qu'un nœud est traité, nous n'en n'avons plus besoin, nous pouvons le supprimer.
